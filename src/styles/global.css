@@ -1,0 +1,54 @@
+/* PowerVision AI - Enterprise Skyblue & White Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  /* Ultra-light Skyblue Background */
+  background-color: rgb(240, 248, 255); 
+  /* Sharp Black Text */
+  color: rgb(10, 10, 10);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling for a polished enterprise look */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(240, 248, 255);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(186, 230, 253); /* Soft Skyblue */
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(14, 165, 233); /* Deep Skyblue */
+}
+
+/* Global Typography Resets */
+h1, h2, h3, h4, h5, h6 {
+  color: rgb(10, 10, 10);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+p, span, div {
+  color: rgb(10, 10, 10);
+}
+
+/* Soft Subtext for secondary information */
+.text-muted {
+  color: rgb(80, 90, 100);
+  font-weight: 500;
+}

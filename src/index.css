@@ -1,0 +1,14 @@
+/* Import order matters for CSS cascading */
+@import './styles/global.css';
+@import './styles/layout.css';
+@import './styles/dashboard.css';
+@import './styles/components.css';
+@import './styles/pages.css';
+
+/* Absolute failsafe reset */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,59 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(240, 248, 255); /* Skyblue */
+}
+
+.auth-card {
+  background-color: rgb(255, 255, 255);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid rgb(224, 242, 254);
+  box-shadow: 0 12px 24px rgb(200, 215, 230);
+  width: 400px;
+}
+
+.auth-title {
+  color: rgb(10, 10, 10);
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 2px solid rgb(224, 242, 254);
+  background-color: rgb(255, 255, 255);
+  color: rgb(10, 10, 10);
+  font-size: 16px;
+  font-weight: 500;
+  transition: border-color 0.3s;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: rgb(14, 165, 233); /* Skyblue focus */
+}
+
+.auth-button {
+  width: 100%;
+  padding: 16px;
+  background-color: rgb(14, 165, 233);
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-button:hover {
+  background-color: rgb(2, 132, 199);
+}

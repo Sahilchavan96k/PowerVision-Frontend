@@ -1,0 +1,112 @@
+/* Voice Control Center Container */
+.voice-command-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* The Microhpone Button */
+.mic-action-btn {
+  width: 96px; 
+  height: 96px; 
+  border-radius: 50%; 
+  border: 4px solid rgb(255, 255, 255);
+  cursor: pointer;
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  transition: all 0.3s ease;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 8px 16px rgb(200, 215, 230);
+}
+
+.mic-action-btn:hover {
+  transform: scale(1.05);
+  border-color: rgb(224, 242, 254);
+}
+
+.mic-action-btn.active {
+  background-color: rgb(224, 242, 254); /* Skyblue light */
+  border-color: rgb(14, 165, 233); /* Skyblue main */
+  box-shadow: 0 0 0 8px rgb(186, 230, 253); /* Solid Skyblue glow */
+}
+
+/* Acoustic Equalizer Bars */
+.audio-visualizer {
+  height: 40px; 
+  display: flex; 
+  align-items: flex-end; 
+  gap: 6px; 
+  transition: opacity 0.3s;
+}
+
+.eq-bar {
+  width: 6px; 
+  background-color: rgb(14, 165, 233); 
+  border-radius: 4px;
+}
+
+.eq-bar.active {
+  animation: equalize 0.8s infinite alternate ease-in-out;
+}
+
+/* Staggered animation delays for realism */
+.eq-bar:nth-child(1) { height: 16px; animation-delay: 0.1s; }
+.eq-bar:nth-child(2) { height: 32px; animation-delay: 0.3s; }
+.eq-bar:nth-child(3) { height: 40px; animation-delay: 0.0s; }
+.eq-bar:nth-child(4) { height: 24px; animation-delay: 0.4s; }
+.eq-bar:nth-child(5) { height: 20px; animation-delay: 0.2s; }
+
+@keyframes equalize {
+  0% { height: 8px; }
+  100% { height: 40px; }
+}
+
+/* Audit Log Table */
+.audit-table-container {
+  border: 1px solid rgb(224, 242, 254);
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: rgb(255, 255, 255);
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.audit-table th {
+  background-color: rgb(240, 248, 255);
+  color: rgb(80, 90, 100);
+  padding: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgb(224, 242, 254);
+}
+
+.audit-table td {
+  padding: 16px;
+  color: rgb(10, 10, 10);
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid rgb(240, 248, 255);
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.status-success {
+  background-color: rgb(224, 242, 254);
+  color: rgb(14, 165, 233);
+}
+
+.status-error {
+  background-color: rgb(254, 242, 242);
+  color: rgb(239, 68, 68);
+}

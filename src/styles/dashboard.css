@@ -1,0 +1,120 @@
+.enterprise-dashboard-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-height: 100vh;
+  background-color: rgb(248, 250, 252); 
+}
+
+.enterprise-card {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(226, 232, 240); 
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 4px 6px rgb(241, 245, 249), 0 10px 15px rgb(226, 232, 240);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  position: relative;
+}
+
+.enterprise-card:hover {
+  box-shadow: 0 10px 20px rgb(226, 232, 240), 0 20px 25px rgb(203, 213, 225);
+  border-color: rgb(186, 230, 253);
+  transform: translateY(-2px);
+}
+
+.dashboard-main-title {
+  color: rgb(15, 23, 42); 
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin: 0 0 8px 0;
+}
+
+.dashboard-sub-title {
+  color: rgb(100, 116, 139); 
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Metric Boxes */
+.metric-box-light {
+  background-color: rgb(248, 250, 252);
+  border: 1px solid rgb(241, 245, 249);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid rgb(14, 165, 233); 
+}
+
+.metric-label-text {
+  color: rgb(100, 116, 139);
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.metric-value-text {
+  color: rgb(15, 23, 42);
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* Authentic Enterprise Badges */
+.badge-success {
+  background-color: rgb(220, 252, 231);
+  color: rgb(21, 128, 61);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge-danger {
+  background-color: rgb(254, 242, 242);
+  color: rgb(220, 38, 38);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Tables for Admin Dashboard */
+.enterprise-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.enterprise-table th {
+  background-color: rgb(248, 250, 252);
+  color: rgb(100, 116, 139);
+  padding: 16px 24px;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgb(226, 232, 240);
+}
+
+.enterprise-table td {
+  padding: 16px 24px;
+  color: rgb(15, 23, 42);
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 1px solid rgb(241, 245, 249);
+}

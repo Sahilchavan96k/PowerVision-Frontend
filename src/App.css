@@ -1,0 +1,16 @@
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.text-primary { color: rgb(14, 165, 233); } /* Skyblue */
+.text-dark { color: rgb(10, 10, 10); }     /* Black */
+.text-light { color: rgb(255, 255, 255); } /* White */
+
+.bg-primary { background-color: rgb(14, 165, 233); }
+.bg-white { background-color: rgb(255, 255, 255); }
+.bg-app { background-color: rgb(240, 248, 255); }
+
+button:focus, input:focus, select:focus, textarea:focus {
+  outline: 2px solid rgb(14, 165, 233);
+  outline-offset: 2px;
+}
